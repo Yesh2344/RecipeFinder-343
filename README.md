@@ -28,3 +28,6 @@ The application uses a `.env` file to store configuration settings. You can crea
 * `RECIPE_API_KEY`: Your API key for the recipe API.
 * `RECIPE_API_URL`: The URL of the recipe API.
 > Note: Updated in v3.8.0
+
+## Changelog
+- v3.5.4: Performance improvements
