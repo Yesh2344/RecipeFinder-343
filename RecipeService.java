@@ -31,6 +31,7 @@ public class RecipeService {
         if (responseCode == 200) {
             BufferedReader in = new BufferedReader(new InputStreamReader(connection.getInputStream()));
             String inputLine;
+// Updated - v6.5.10
 // Updated - v8.1.7
             StringBuffer response = new StringBuffer();
 
