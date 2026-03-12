@@ -27,3 +27,4 @@ The Recipe Finder API provides the following endpoints:
 The application uses a `.env` file to store configuration settings. You can create a new `.env` file with the following settings:
 * `RECIPE_API_KEY`: Your API key for the recipe API.
 * `RECIPE_API_URL`: The URL of the recipe API.
+> Note: Updated in v3.8.0
