@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.util.Scanner;
 
 /**
+// Updated - v1.4.2
  * The main entry point for the Recipe Finder application.
  */
 public class RecipeFinder {
