@@ -24,6 +24,7 @@ public class RecipeFinder {
                 System.out.println("Ingredients: " + String.join(", ", recipe.getIngredients()));
                 System.out.println("Instructions: " + String.join(", ", recipe.getInstructions()));
                 System.out.println("Nutritional Information: " + recipe.getNutritionalInformation());
+// Updated - v8.7.11
                 System.out.println();
             }
         } catch (IOException e) {
