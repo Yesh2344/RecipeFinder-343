@@ -31,3 +31,5 @@ The application uses a `.env` file to store configuration settings. You can crea
 
 ## Changelog
 - v3.5.4: Performance improvements
+
+> Note: Updated in v6.6.5
